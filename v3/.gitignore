@@ -1,0 +1,11 @@
+# Datos reales de clientes: NO se suben al repositorio (privacidad)
+datos/
+
+# Archivos generados por Python
+__pycache__/
+*.pyc
+
+# Entornos y editores
+.venv/
+.vscode/
+.idea/
