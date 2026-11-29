@@ -1,5 +1,7 @@
 # Datos reales de clientes: NO se suben al repositorio (privacidad)
 datos/
+*.db
+*.db-journal
 
 # Archivos generados por Python
 __pycache__/
